@@ -1,0 +1,1032 @@
+# Results of search.c for Section 5 of the paper, December 2026. The head of search.c explains the method.
+# Every line is the first line of the output for one vector x of multiplicities.
+#   solutions: solutions of (2.2) that satisfy the necessary condition (2.5) and in which every S_i divides N
+#   idp, not: solutions that are proved to be IDP or not to be IDP. open: solutions with N > LIMIT that are not decided
+#   none, one, several: posets that belong to no, to one, to more than one IDP reflexive simplex
+#   undecided: posets with open solutions. at most one: posets with at most one solution that is IDP or open
+
+# 1. d = 4, x_i <= 4. search 600 2000000 x_1 x_2 x_3 x_4
+#    There are 40 posets. For 28 vectors some posets have several IDP simplices, for the other 228 all posets have at most one.
+x 1 1 1 1 solutions 47 idp 45 not 2 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 1 2 solutions 57 idp 40 not 17 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 1 3 solutions 61 idp 40 not 21 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 1 4 solutions 79 idp 40 not 39 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 2 1 solutions 49 idp 44 not 5 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 2 2 solutions 54 idp 40 not 14 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 2 3 solutions 63 idp 40 not 23 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 2 4 solutions 69 idp 39 not 29 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 1 3 1 solutions 50 idp 44 not 6 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 3 2 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 3 3 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 1 3 4 solutions 65 idp 37 not 25 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 1 1 4 1 solutions 49 idp 44 not 5 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 4 2 solutions 60 idp 39 not 20 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 1 4 3 solutions 57 idp 38 not 17 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 1 1 4 4 solutions 57 idp 36 not 17 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 1 2 1 1 solutions 43 idp 41 not 2 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 1 2 solutions 61 idp 40 not 21 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 1 3 solutions 49 idp 40 not 9 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 1 4 solutions 74 idp 39 not 34 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 2 2 1 solutions 45 idp 41 not 4 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 2 2 solutions 48 idp 40 not 8 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 2 3 solutions 57 idp 39 not 17 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 2 2 4 solutions 49 idp 37 not 9 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 1 2 3 1 solutions 46 idp 41 not 5 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 3 2 solutions 50 idp 39 not 10 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 2 3 3 solutions 59 idp 37 not 19 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 1 2 3 4 solutions 64 idp 35 not 24 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 1 2 4 1 solutions 44 idp 41 not 3 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 4 2 solutions 44 idp 38 not 4 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 1 2 4 3 solutions 47 idp 36 not 7 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 1 2 4 4 solutions 45 idp 33 not 5 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 1 3 1 1 solutions 44 idp 41 not 3 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 1 2 solutions 54 idp 40 not 14 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 1 3 solutions 50 idp 40 not 10 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 1 4 solutions 80 idp 39 not 40 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 3 2 1 solutions 42 idp 41 not 1 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 2 2 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 2 3 solutions 60 idp 38 not 20 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 1 3 2 4 solutions 44 idp 36 not 4 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 1 3 3 1 solutions 42 idp 41 not 1 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 3 2 solutions 46 idp 38 not 6 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 1 3 3 3 solutions 50 idp 36 not 10 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 1 3 3 4 solutions 59 idp 34 not 19 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 1 3 4 1 solutions 47 idp 41 not 6 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 4 2 solutions 47 idp 37 not 7 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 1 3 4 3 solutions 50 idp 34 not 10 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 1 3 4 4 solutions 53 idp 30 not 13 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 1 4 1 1 solutions 43 idp 41 not 2 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 4 1 2 solutions 56 idp 40 not 16 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 4 1 3 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 4 1 4 solutions 75 idp 37 not 35 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 1 4 2 1 solutions 44 idp 41 not 3 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 4 2 2 solutions 44 idp 39 not 4 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 1 4 2 3 solutions 58 idp 37 not 18 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 1 4 2 4 solutions 54 idp 35 not 14 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 1 4 3 1 solutions 41 idp 41 not 0 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 4 3 2 solutions 41 idp 38 not 1 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 1 4 3 3 solutions 43 idp 35 not 3 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 1 4 3 4 solutions 62 idp 31 not 22 open 9 | posets: none 0 one 31 several 0 undecided 9 | at most one 40
+x 1 4 4 1 solutions 42 idp 41 not 1 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 4 4 2 solutions 41 idp 36 not 1 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 1 4 4 3 solutions 46 idp 33 not 6 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 1 4 4 4 solutions 49 idp 30 not 9 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 2 1 1 1 solutions 43 idp 42 not 1 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 1 2 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 1 3 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 1 4 solutions 77 idp 40 not 37 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 2 1 solutions 50 idp 42 not 8 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 2 2 solutions 56 idp 40 not 16 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 2 3 solutions 63 idp 39 not 23 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 1 2 4 solutions 69 idp 38 not 29 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 2 1 3 1 solutions 48 idp 42 not 6 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 3 2 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 3 3 solutions 45 idp 38 not 5 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 2 1 3 4 solutions 63 idp 36 not 23 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 1 4 1 solutions 48 idp 42 not 6 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 4 2 solutions 62 idp 39 not 22 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 1 4 3 solutions 58 idp 36 not 18 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 1 4 4 solutions 57 idp 33 not 17 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 2 2 1 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 1 2 solutions 60 idp 40 not 20 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 1 3 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 1 4 solutions 74 idp 39 not 34 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 2 2 1 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 2 2 solutions 48 idp 40 not 8 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 2 3 solutions 57 idp 38 not 17 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 2 2 2 4 solutions 50 idp 36 not 10 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 2 3 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 3 2 solutions 49 idp 38 not 9 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 2 2 3 3 solutions 55 idp 36 not 15 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 2 3 4 solutions 65 idp 33 not 25 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 2 2 4 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 4 2 solutions 44 idp 37 not 4 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 2 2 4 3 solutions 47 idp 34 not 7 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 2 2 4 4 solutions 47 idp 31 not 7 open 9 | posets: none 0 one 31 several 0 undecided 9 | at most one 40
+x 2 3 1 1 solutions 42 idp 40 not 2 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 1 2 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 1 3 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 3 1 4 solutions 78 idp 37 not 38 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 2 3 2 1 solutions 42 idp 40 not 2 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 2 2 solutions 49 idp 39 not 9 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 3 2 3 solutions 58 idp 36 not 18 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 3 2 4 solutions 45 idp 35 not 5 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 2 3 3 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 3 2 solutions 46 idp 38 not 6 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 2 3 3 3 solutions 46 idp 34 not 6 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 2 3 3 4 solutions 58 idp 31 not 18 open 9 | posets: none 0 one 31 several 0 undecided 9 | at most one 40
+x 2 3 4 1 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 4 2 solutions 49 idp 36 not 9 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 3 4 3 solutions 50 idp 33 not 10 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 2 3 4 4 solutions 52 idp 30 not 12 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 2 4 1 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 4 1 2 solutions 57 idp 40 not 17 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 4 1 3 solutions 44 idp 39 not 4 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 4 1 4 solutions 72 idp 37 not 32 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 2 4 2 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 4 2 2 solutions 47 idp 38 not 7 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 2 4 2 3 solutions 58 idp 36 not 18 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 4 2 4 solutions 52 idp 33 not 12 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 2 4 3 1 solutions 40 idp 40 not 0 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 4 3 2 solutions 41 idp 36 not 1 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 2 4 3 3 solutions 42 idp 33 not 2 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 2 4 3 4 solutions 62 idp 30 not 22 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 2 4 4 1 solutions 41 idp 39 not 1 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 2 4 4 2 solutions 43 idp 35 not 3 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 2 4 4 3 solutions 46 idp 30 not 6 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 2 4 4 4 solutions 48 idp 29 not 8 open 11 | posets: none 0 one 29 several 0 undecided 11 | at most one 40
+x 3 1 1 1 solutions 47 idp 42 not 5 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 1 2 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 1 3 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 1 4 solutions 81 idp 39 not 41 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 1 2 1 solutions 46 idp 42 not 4 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 2 2 solutions 51 idp 40 not 11 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 2 3 solutions 65 idp 39 not 25 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 1 2 4 solutions 66 idp 37 not 26 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 3 1 3 1 solutions 49 idp 42 not 7 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 3 2 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 1 3 3 solutions 50 idp 38 not 10 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 3 1 3 4 solutions 67 idp 36 not 27 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 1 4 1 solutions 48 idp 42 not 6 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 4 2 solutions 61 idp 38 not 21 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 3 1 4 3 solutions 56 idp 36 not 16 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 1 4 4 solutions 55 idp 33 not 15 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 3 2 1 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 1 2 solutions 58 idp 40 not 18 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 1 3 solutions 48 idp 39 not 8 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 2 1 4 solutions 74 idp 38 not 34 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 3 2 2 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 2 2 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 2 2 3 solutions 59 idp 37 not 19 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 3 2 2 4 solutions 45 idp 35 not 5 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 3 2 3 1 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 3 2 solutions 51 idp 38 not 11 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 3 2 3 3 solutions 59 idp 36 not 19 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 2 3 4 solutions 64 idp 31 not 24 open 9 | posets: none 0 one 31 several 0 undecided 9 | at most one 40
+x 3 2 4 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 4 2 solutions 44 idp 36 not 4 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 2 4 3 solutions 48 idp 33 not 8 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 3 2 4 4 solutions 43 idp 30 not 3 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 3 3 1 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 1 2 solutions 53 idp 40 not 13 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 1 3 solutions 49 idp 39 not 9 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 3 1 4 solutions 80 idp 37 not 40 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 3 3 2 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 2 2 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 3 2 3 solutions 59 idp 36 not 19 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 3 2 4 solutions 41 idp 33 not 1 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 3 3 3 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 3 2 solutions 47 idp 36 not 7 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 3 3 3 solutions 49 idp 34 not 9 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 3 3 3 4 solutions 59 idp 30 not 19 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 3 3 4 1 solutions 45 idp 39 not 5 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 3 4 2 solutions 47 idp 35 not 7 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 3 3 4 3 solutions 51 idp 30 not 11 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 3 3 4 4 solutions 50 idp 28 not 10 open 12 | posets: none 0 one 28 several 0 undecided 12 | at most one 40
+x 3 4 1 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 4 1 2 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 4 1 3 solutions 47 idp 39 not 7 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 3 4 1 4 solutions 74 idp 37 not 34 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 3 4 2 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 4 2 2 solutions 45 idp 38 not 5 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 3 4 2 3 solutions 59 idp 35 not 19 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 3 4 2 4 solutions 50 idp 31 not 10 open 9 | posets: none 0 one 31 several 0 undecided 9 | at most one 40
+x 3 4 3 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 4 3 2 solutions 41 idp 36 not 1 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 3 4 3 3 solutions 45 idp 32 not 5 open 8 | posets: none 0 one 32 several 0 undecided 8 | at most one 40
+x 3 4 3 4 solutions 62 idp 30 not 22 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 3 4 4 1 solutions 41 idp 38 not 1 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 3 4 4 2 solutions 42 idp 33 not 2 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 3 4 4 3 solutions 47 idp 30 not 7 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 3 4 4 4 solutions 46 idp 26 not 6 open 14 | posets: none 0 one 26 several 0 undecided 14 | at most one 40
+x 4 1 1 1 solutions 43 idp 42 not 1 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 4 1 1 2 solutions 57 idp 40 not 17 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 1 1 3 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 1 1 4 solutions 79 idp 39 not 39 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 1 2 1 solutions 49 idp 42 not 7 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 4 1 2 2 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 1 2 3 solutions 64 idp 39 not 24 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 1 2 4 solutions 72 idp 37 not 32 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 4 1 3 1 solutions 48 idp 42 not 6 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 4 1 3 2 solutions 43 idp 39 not 3 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 1 3 3 solutions 45 idp 36 not 5 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 4 1 3 4 solutions 65 idp 34 not 25 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 4 1 4 1 solutions 47 idp 42 not 5 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 4 1 4 2 solutions 62 idp 38 not 22 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 4 1 4 3 solutions 58 idp 36 not 18 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 4 1 4 4 solutions 61 idp 33 not 21 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 4 2 1 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 2 1 2 solutions 61 idp 40 not 21 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 2 1 3 solutions 44 idp 39 not 4 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 2 1 4 solutions 73 idp 37 not 33 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 4 2 2 1 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 2 2 2 solutions 48 idp 39 not 8 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 2 2 3 solutions 59 idp 37 not 19 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 4 2 2 4 solutions 49 idp 35 not 9 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 4 2 3 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 2 3 2 solutions 47 idp 38 not 7 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 4 2 3 3 solutions 55 idp 35 not 15 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 4 2 3 4 solutions 66 idp 31 not 26 open 9 | posets: none 0 one 31 several 0 undecided 9 | at most one 40
+x 4 2 4 1 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 2 4 2 solutions 45 idp 36 not 5 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 4 2 4 3 solutions 46 idp 32 not 6 open 8 | posets: none 0 one 32 several 0 undecided 8 | at most one 40
+x 4 2 4 4 solutions 48 idp 30 not 8 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 4 3 1 1 solutions 42 idp 40 not 2 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 3 1 2 solutions 54 idp 40 not 14 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 3 1 3 solutions 46 idp 39 not 6 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 3 1 4 solutions 79 idp 37 not 39 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 4 3 2 1 solutions 42 idp 40 not 2 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 3 2 2 solutions 46 idp 38 not 6 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 4 3 2 3 solutions 60 idp 36 not 20 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 4 3 2 4 solutions 46 idp 32 not 6 open 8 | posets: none 0 one 32 several 0 undecided 8 | at most one 40
+x 4 3 3 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 3 3 2 solutions 45 idp 36 not 5 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 4 3 3 3 solutions 46 idp 33 not 6 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 4 3 3 4 solutions 61 idp 30 not 21 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 4 3 4 1 solutions 47 idp 39 not 7 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 3 4 2 solutions 47 idp 34 not 7 open 6 | posets: none 0 one 34 several 0 undecided 6 | at most one 40
+x 4 3 4 3 solutions 50 idp 30 not 10 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 4 3 4 4 solutions 53 idp 27 not 13 open 13 | posets: none 0 one 27 several 0 undecided 13 | at most one 40
+x 4 4 1 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 4 1 2 solutions 56 idp 40 not 16 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 4 1 3 solutions 44 idp 37 not 4 open 3 | posets: none 0 one 37 several 0 undecided 3 | at most one 40
+x 4 4 1 4 solutions 73 idp 36 not 33 open 4 | posets: none 0 one 36 several 0 undecided 4 | at most one 40
+x 4 4 2 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 4 4 2 2 solutions 45 idp 38 not 5 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 4 4 2 3 solutions 59 idp 35 not 19 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 4 4 2 4 solutions 54 idp 30 not 14 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 4 4 3 1 solutions 40 idp 39 not 0 open 1 | posets: none 0 one 39 several 0 undecided 1 | at most one 40
+x 4 4 3 2 solutions 40 idp 35 not 0 open 5 | posets: none 0 one 35 several 0 undecided 5 | at most one 40
+x 4 4 3 3 solutions 42 idp 30 not 2 open 10 | posets: none 0 one 30 several 0 undecided 10 | at most one 40
+x 4 4 3 4 solutions 62 idp 28 not 22 open 12 | posets: none 0 one 28 several 0 undecided 12 | at most one 40
+x 4 4 4 1 solutions 43 idp 38 not 3 open 2 | posets: none 0 one 38 several 0 undecided 2 | at most one 40
+x 4 4 4 2 solutions 42 idp 33 not 2 open 7 | posets: none 0 one 33 several 0 undecided 7 | at most one 40
+x 4 4 4 3 solutions 47 idp 29 not 7 open 11 | posets: none 0 one 29 several 0 undecided 11 | at most one 40
+x 4 4 4 4 solutions 49 idp 26 not 9 open 14 | posets: none 0 one 26 several 0 undecided 14 | at most one 40
+
+# 2. d = 4, x_i <= 3, with a bound that decides everything. search 600 210000000 x_1 x_2 x_3 x_4
+#    Every poset has at least one IDP simplex.
+x 1 1 1 1 solutions 47 idp 45 not 2 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 1 2 solutions 57 idp 40 not 17 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 1 3 solutions 61 idp 40 not 21 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 2 1 solutions 49 idp 44 not 5 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 2 2 solutions 54 idp 40 not 14 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 2 3 solutions 63 idp 40 not 23 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 3 1 solutions 50 idp 44 not 6 open 0 | posets: none 0 one 37 several 3 undecided 0 | at most one 37
+x 1 1 3 2 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 1 3 3 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 1 1 solutions 43 idp 41 not 2 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 1 2 solutions 61 idp 40 not 21 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 1 3 solutions 49 idp 40 not 9 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 2 1 solutions 45 idp 41 not 4 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 2 2 solutions 48 idp 40 not 8 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 2 3 solutions 57 idp 40 not 17 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 3 1 solutions 46 idp 41 not 5 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 2 3 2 solutions 50 idp 40 not 10 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 2 3 3 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 1 1 solutions 44 idp 41 not 3 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 1 2 solutions 54 idp 40 not 14 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 1 3 solutions 50 idp 40 not 10 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 2 1 solutions 42 idp 41 not 1 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 2 2 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 2 3 solutions 60 idp 40 not 20 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 3 1 solutions 42 idp 41 not 1 open 0 | posets: none 0 one 39 several 1 undecided 0 | at most one 39
+x 1 3 3 2 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 1 3 3 3 solutions 50 idp 40 not 10 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 1 1 solutions 43 idp 42 not 1 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 1 2 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 1 3 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 2 1 solutions 50 idp 42 not 8 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 2 2 solutions 56 idp 40 not 16 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 2 3 solutions 63 idp 40 not 23 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 3 1 solutions 48 idp 42 not 6 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 2 1 3 2 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 1 3 3 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 1 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 1 2 solutions 60 idp 40 not 20 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 1 3 solutions 45 idp 40 not 5 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 2 1 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 2 2 solutions 48 idp 40 not 8 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 2 3 solutions 57 idp 40 not 17 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 3 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 3 2 solutions 49 idp 40 not 9 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 2 3 3 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 1 1 solutions 42 idp 40 not 2 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 1 2 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 1 3 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 2 1 solutions 42 idp 40 not 2 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 2 2 solutions 49 idp 40 not 9 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 2 3 solutions 58 idp 40 not 18 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 3 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 3 2 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 2 3 3 3 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 1 1 solutions 47 idp 42 not 5 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 1 2 solutions 55 idp 40 not 15 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 1 3 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 2 1 solutions 46 idp 42 not 4 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 2 2 solutions 51 idp 40 not 11 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 2 3 solutions 65 idp 40 not 25 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 3 1 solutions 49 idp 42 not 7 open 0 | posets: none 0 one 38 several 2 undecided 0 | at most one 38
+x 3 1 3 2 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 1 3 3 solutions 50 idp 40 not 10 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 1 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 1 2 solutions 58 idp 40 not 18 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 1 3 solutions 48 idp 40 not 8 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 2 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 2 2 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 2 3 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 3 1 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 3 2 solutions 51 idp 40 not 11 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 2 3 3 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 1 1 solutions 44 idp 40 not 4 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 1 2 solutions 53 idp 40 not 13 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 1 3 solutions 49 idp 40 not 9 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 2 1 solutions 41 idp 40 not 1 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 2 2 solutions 46 idp 40 not 6 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 2 3 solutions 59 idp 40 not 19 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 3 1 solutions 43 idp 40 not 3 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 3 2 solutions 47 idp 40 not 7 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+x 3 3 3 3 solutions 49 idp 40 not 9 open 0 | posets: none 0 one 40 several 0 undecided 0 | at most one 40
+
+# 3. d = 5, x_i <= 3, x_4 >= 2, x_5 >= 2. search K 100000 x_1 x_2 x_3 x_4 x_5
+#    There are 357 posets, and all of them have at most one. K is the first of the numbers 600, 4000, 20000 that shows this.
+x 1 1 1 2 2 (K = 600) solutions 1030 idp 202 not 675 open 153 | posets: none 2 one 202 several 0 undecided 153 | at most one 357
+x 1 1 1 2 3 (K = 4000) solutions 1229 idp 160 not 874 open 195 | posets: none 2 one 160 several 0 undecided 195 | at most one 357
+x 1 1 1 3 2 (K = 600) solutions 759 idp 160 not 404 open 195 | posets: none 2 one 160 several 0 undecided 195 | at most one 357
+x 1 1 1 3 3 (K = 4000) solutions 1076 idp 129 not 721 open 226 | posets: none 2 one 129 several 0 undecided 226 | at most one 357
+x 1 1 2 2 2 (K = 4000) solutions 804 idp 159 not 449 open 196 | posets: none 2 one 159 several 0 undecided 196 | at most one 357
+x 1 1 2 2 3 (K = 4000) solutions 1025 idp 120 not 670 open 235 | posets: none 2 one 120 several 0 undecided 235 | at most one 357
+x 1 1 2 3 2 (K = 4000) solutions 786 idp 125 not 431 open 230 | posets: none 2 one 125 several 0 undecided 230 | at most one 357
+x 1 1 2 3 3 (K = 20000) solutions 1403 idp 95 not 1048 open 260 | posets: none 2 one 95 several 0 undecided 260 | at most one 357
+x 1 1 3 2 2 (K = 600) solutions 652 idp 130 not 297 open 225 | posets: none 2 one 130 several 0 undecided 225 | at most one 357
+x 1 1 3 2 3 (K = 4000) solutions 980 idp 99 not 625 open 256 | posets: none 2 one 99 several 0 undecided 256 | at most one 357
+x 1 1 3 3 2 (K = 4000) solutions 686 idp 98 not 331 open 257 | posets: none 2 one 98 several 0 undecided 257 | at most one 357
+x 1 1 3 3 3 (K = 20000) solutions 733 idp 78 not 378 open 277 | posets: none 2 one 78 several 0 undecided 277 | at most one 357
+x 1 2 1 2 2 (K = 4000) solutions 970 idp 169 not 615 open 186 | posets: none 2 one 169 several 0 undecided 186 | at most one 357
+x 1 2 1 2 3 (K = 4000) solutions 1074 idp 128 not 719 open 227 | posets: none 2 one 128 several 0 undecided 227 | at most one 357
+x 1 2 1 3 2 (K = 4000) solutions 699 idp 132 not 344 open 223 | posets: none 2 one 132 several 0 undecided 223 | at most one 357
+x 1 2 1 3 3 (K = 4000) solutions 754 idp 103 not 399 open 252 | posets: none 2 one 103 several 0 undecided 252 | at most one 357
+x 1 2 2 2 2 (K = 4000) solutions 680 idp 123 not 325 open 232 | posets: none 2 one 123 several 0 undecided 232 | at most one 357
+x 1 2 2 2 3 (K = 4000) solutions 876 idp 93 not 521 open 262 | posets: none 2 one 93 several 0 undecided 262 | at most one 357
+x 1 2 2 3 2 (K = 4000) solutions 735 idp 98 not 380 open 257 | posets: none 2 one 98 several 0 undecided 257 | at most one 357
+x 1 2 2 3 3 (K = 4000) solutions 1055 idp 75 not 700 open 280 | posets: none 2 one 75 several 0 undecided 280 | at most one 357
+x 1 2 3 2 2 (K = 4000) solutions 770 idp 102 not 415 open 253 | posets: none 2 one 102 several 0 undecided 253 | at most one 357
+x 1 2 3 2 3 (K = 4000) solutions 906 idp 76 not 551 open 279 | posets: none 2 one 76 several 0 undecided 279 | at most one 357
+x 1 2 3 3 2 (K = 4000) solutions 727 idp 79 not 372 open 276 | posets: none 2 one 79 several 0 undecided 276 | at most one 357
+x 1 2 3 3 3 (K = 20000) solutions 756 idp 59 not 401 open 296 | posets: none 2 one 59 several 0 undecided 296 | at most one 357
+x 1 3 1 2 2 (K = 600) solutions 757 idp 147 not 401 open 209 | posets: none 1 one 147 several 0 undecided 209 | at most one 357
+x 1 3 1 2 3 (K = 4000) solutions 1091 idp 115 not 736 open 240 | posets: none 2 one 115 several 0 undecided 240 | at most one 357
+x 1 3 1 3 2 (K = 600) solutions 629 idp 116 not 273 open 240 | posets: none 1 one 116 several 0 undecided 240 | at most one 357
+x 1 3 1 3 3 (K = 4000) solutions 796 idp 88 not 441 open 267 | posets: none 2 one 88 several 0 undecided 267 | at most one 357
+x 1 3 2 2 2 (K = 4000) solutions 604 idp 107 not 249 open 248 | posets: none 2 one 107 several 0 undecided 248 | at most one 357
+x 1 3 2 2 3 (K = 4000) solutions 834 idp 79 not 479 open 276 | posets: none 2 one 79 several 0 undecided 276 | at most one 357
+x 1 3 2 3 2 (K = 4000) solutions 716 idp 83 not 361 open 272 | posets: none 2 one 83 several 0 undecided 272 | at most one 357
+x 1 3 2 3 3 (K = 20000) solutions 1135 idp 62 not 780 open 293 | posets: none 2 one 62 several 0 undecided 293 | at most one 357
+x 1 3 3 2 2 (K = 4000) solutions 566 idp 87 not 211 open 268 | posets: none 2 one 87 several 0 undecided 268 | at most one 357
+x 1 3 3 2 3 (K = 4000) solutions 886 idp 67 not 531 open 288 | posets: none 2 one 67 several 0 undecided 288 | at most one 357
+x 1 3 3 3 2 (K = 4000) solutions 669 idp 65 not 314 open 290 | posets: none 2 one 65 several 0 undecided 290 | at most one 357
+x 1 3 3 3 3 (K = 20000) solutions 744 idp 48 not 389 open 307 | posets: none 2 one 48 several 0 undecided 307 | at most one 357
+x 2 1 1 2 2 (K = 600) solutions 1002 idp 179 not 647 open 176 | posets: none 2 one 179 several 0 undecided 176 | at most one 357
+x 2 1 1 2 3 (K = 4000) solutions 1168 idp 144 not 813 open 211 | posets: none 2 one 144 several 0 undecided 211 | at most one 357
+x 2 1 1 3 2 (K = 4000) solutions 692 idp 146 not 337 open 209 | posets: none 2 one 146 several 0 undecided 209 | at most one 357
+x 2 1 1 3 3 (K = 4000) solutions 956 idp 110 not 601 open 245 | posets: none 2 one 110 several 0 undecided 245 | at most one 357
+x 2 1 2 2 2 (K = 4000) solutions 856 idp 130 not 501 open 225 | posets: none 2 one 130 several 0 undecided 225 | at most one 357
+x 2 1 2 2 3 (K = 4000) solutions 1071 idp 104 not 716 open 251 | posets: none 2 one 104 several 0 undecided 251 | at most one 357
+x 2 1 2 3 2 (K = 4000) solutions 779 idp 105 not 424 open 250 | posets: none 2 one 105 several 0 undecided 250 | at most one 357
+x 2 1 2 3 3 (K = 20000) solutions 1268 idp 80 not 913 open 275 | posets: none 2 one 80 several 0 undecided 275 | at most one 357
+x 2 1 3 2 2 (K = 4000) solutions 692 idp 111 not 337 open 244 | posets: none 2 one 111 several 0 undecided 244 | at most one 357
+x 2 1 3 2 3 (K = 20000) solutions 960 idp 81 not 605 open 274 | posets: none 2 one 81 several 0 undecided 274 | at most one 357
+x 2 1 3 3 2 (K = 4000) solutions 633 idp 88 not 278 open 267 | posets: none 2 one 88 several 0 undecided 267 | at most one 357
+x 2 1 3 3 3 (K = 20000) solutions 713 idp 63 not 358 open 292 | posets: none 2 one 63 several 0 undecided 292 | at most one 357
+x 2 2 1 2 2 (K = 4000) solutions 947 idp 146 not 592 open 209 | posets: none 2 one 146 several 0 undecided 209 | at most one 357
+x 2 2 1 2 3 (K = 4000) solutions 1009 idp 111 not 654 open 244 | posets: none 2 one 111 several 0 undecided 244 | at most one 357
+x 2 2 1 3 2 (K = 4000) solutions 624 idp 114 not 269 open 241 | posets: none 2 one 114 several 0 undecided 241 | at most one 357
+x 2 2 1 3 3 (K = 4000) solutions 661 idp 86 not 306 open 269 | posets: none 2 one 86 several 0 undecided 269 | at most one 357
+x 2 2 2 2 2 (K = 4000) solutions 698 idp 104 not 343 open 251 | posets: none 2 one 104 several 0 undecided 251 | at most one 357
+x 2 2 2 2 3 (K = 4000) solutions 893 idp 78 not 538 open 277 | posets: none 2 one 78 several 0 undecided 277 | at most one 357
+x 2 2 2 3 2 (K = 20000) solutions 693 idp 82 not 338 open 273 | posets: none 2 one 82 several 0 undecided 273 | at most one 357
+x 2 2 2 3 3 (K = 4000) solutions 992 idp 60 not 637 open 295 | posets: none 2 one 60 several 0 undecided 295 | at most one 357
+x 2 2 3 2 2 (K = 4000) solutions 790 idp 84 not 435 open 271 | posets: none 2 one 84 several 0 undecided 271 | at most one 357
+x 2 2 3 2 3 (K = 20000) solutions 875 idp 65 not 520 open 290 | posets: none 2 one 65 several 0 undecided 290 | at most one 357
+x 2 2 3 3 2 (K = 20000) solutions 649 idp 64 not 294 open 291 | posets: none 2 one 64 several 0 undecided 291 | at most one 357
+x 2 2 3 3 3 (K = 20000) solutions 697 idp 48 not 342 open 307 | posets: none 2 one 48 several 0 undecided 307 | at most one 357
+x 2 3 1 2 2 (K = 4000) solutions 776 idp 129 not 421 open 226 | posets: none 2 one 129 several 0 undecided 226 | at most one 357
+x 2 3 1 2 3 (K = 4000) solutions 1072 idp 94 not 717 open 261 | posets: none 2 one 94 several 0 undecided 261 | at most one 357
+x 2 3 1 3 2 (K = 4000) solutions 610 idp 96 not 255 open 259 | posets: none 2 one 96 several 0 undecided 259 | at most one 357
+x 2 3 1 3 3 (K = 20000) solutions 722 idp 73 not 367 open 282 | posets: none 2 one 73 several 0 undecided 282 | at most one 357
+x 2 3 2 2 2 (K = 4000) solutions 662 idp 88 not 307 open 267 | posets: none 2 one 88 several 0 undecided 267 | at most one 357
+x 2 3 2 2 3 (K = 20000) solutions 868 idp 68 not 513 open 287 | posets: none 2 one 68 several 0 undecided 287 | at most one 357
+x 2 3 2 3 2 (K = 4000) solutions 713 idp 67 not 358 open 288 | posets: none 2 one 67 several 0 undecided 288 | at most one 357
+x 2 3 2 3 3 (K = 20000) solutions 1070 idp 50 not 715 open 305 | posets: none 2 one 50 several 0 undecided 305 | at most one 357
+x 2 3 3 2 2 (K = 4000) solutions 642 idp 72 not 287 open 283 | posets: none 2 one 72 several 0 undecided 283 | at most one 357
+x 2 3 3 2 3 (K = 20000) solutions 858 idp 53 not 503 open 302 | posets: none 2 one 53 several 0 undecided 302 | at most one 357
+x 2 3 3 3 2 (K = 4000) solutions 639 idp 54 not 284 open 301 | posets: none 2 one 54 several 0 undecided 301 | at most one 357
+x 2 3 3 3 3 (K = 20000) solutions 664 idp 42 not 309 open 313 | posets: none 2 one 42 several 0 undecided 313 | at most one 357
+x 3 1 1 2 2 (K = 600) solutions 934 idp 166 not 579 open 189 | posets: none 2 one 166 several 0 undecided 189 | at most one 357
+x 3 1 1 2 3 (K = 4000) solutions 1235 idp 131 not 880 open 224 | posets: none 2 one 131 several 0 undecided 224 | at most one 357
+x 3 1 1 3 2 (K = 4000) solutions 738 idp 132 not 383 open 223 | posets: none 2 one 132 several 0 undecided 223 | at most one 357
+x 3 1 1 3 3 (K = 4000) solutions 1034 idp 98 not 679 open 257 | posets: none 2 one 98 several 0 undecided 257 | at most one 357
+x 3 1 2 2 2 (K = 4000) solutions 761 idp 125 not 406 open 230 | posets: none 2 one 125 several 0 undecided 230 | at most one 357
+x 3 1 2 2 3 (K = 4000) solutions 1013 idp 90 not 658 open 265 | posets: none 2 one 90 several 0 undecided 265 | at most one 357
+x 3 1 2 3 2 (K = 4000) solutions 777 idp 95 not 422 open 260 | posets: none 2 one 95 several 0 undecided 260 | at most one 357
+x 3 1 2 3 3 (K = 20000) solutions 1393 idp 73 not 1038 open 282 | posets: none 2 one 73 several 0 undecided 282 | at most one 357
+x 3 1 3 2 2 (K = 4000) solutions 632 idp 102 not 277 open 253 | posets: none 2 one 102 several 0 undecided 253 | at most one 357
+x 3 1 3 2 3 (K = 20000) solutions 1017 idp 74 not 662 open 281 | posets: none 2 one 74 several 0 undecided 281 | at most one 357
+x 3 1 3 3 2 (K = 4000) solutions 711 idp 73 not 356 open 282 | posets: none 2 one 73 several 0 undecided 282 | at most one 357
+x 3 1 3 3 3 (K = 20000) solutions 818 idp 54 not 463 open 301 | posets: none 2 one 54 several 0 undecided 301 | at most one 357
+x 3 2 1 2 2 (K = 4000) solutions 900 idp 133 not 545 open 222 | posets: none 2 one 133 several 0 undecided 222 | at most one 357
+x 3 2 1 2 3 (K = 4000) solutions 1079 idp 101 not 724 open 254 | posets: none 2 one 101 several 0 undecided 254 | at most one 357
+x 3 2 1 3 2 (K = 4000) solutions 674 idp 104 not 319 open 251 | posets: none 2 one 104 several 0 undecided 251 | at most one 357
+x 3 2 1 3 3 (K = 4000) solutions 732 idp 79 not 376 open 277 | posets: none 1 one 79 several 0 undecided 277 | at most one 357
+x 3 2 2 2 2 (K = 4000) solutions 659 idp 93 not 304 open 262 | posets: none 2 one 93 several 0 undecided 262 | at most one 357
+x 3 2 2 2 3 (K = 20000) solutions 859 idp 74 not 504 open 281 | posets: none 2 one 74 several 0 undecided 281 | at most one 357
+x 3 2 2 3 2 (K = 20000) solutions 726 idp 72 not 371 open 283 | posets: none 2 one 72 several 0 undecided 283 | at most one 357
+x 3 2 2 3 3 (K = 4000) solutions 1076 idp 52 not 720 open 304 | posets: none 1 one 52 several 0 undecided 304 | at most one 357
+x 3 2 3 2 2 (K = 4000) solutions 743 idp 75 not 388 open 280 | posets: none 2 one 75 several 0 undecided 280 | at most one 357
+x 3 2 3 2 3 (K = 20000) solutions 912 idp 55 not 557 open 300 | posets: none 2 one 55 several 0 undecided 300 | at most one 357
+x 3 2 3 3 2 (K = 20000) solutions 736 idp 54 not 381 open 301 | posets: none 2 one 54 several 0 undecided 301 | at most one 357
+x 3 2 3 3 3 (K = 20000) solutions 766 idp 44 not 411 open 311 | posets: none 2 one 44 several 0 undecided 311 | at most one 357
+x 3 3 1 2 2 (K = 4000) solutions 710 idp 114 not 355 open 241 | posets: none 2 one 114 several 0 undecided 241 | at most one 357
+x 3 3 1 2 3 (K = 4000) solutions 1096 idp 87 not 741 open 268 | posets: none 2 one 87 several 0 undecided 268 | at most one 357
+x 3 3 1 3 2 (K = 4000) solutions 618 idp 87 not 263 open 268 | posets: none 2 one 87 several 0 undecided 268 | at most one 357
+x 3 3 1 3 3 (K = 20000) solutions 774 idp 64 not 419 open 291 | posets: none 2 one 64 several 0 undecided 291 | at most one 357
+x 3 3 2 2 2 (K = 4000) solutions 588 idp 79 not 233 open 276 | posets: none 2 one 79 several 0 undecided 276 | at most one 357
+x 3 3 2 2 3 (K = 20000) solutions 838 idp 60 not 483 open 295 | posets: none 2 one 60 several 0 undecided 295 | at most one 357
+x 3 3 2 3 2 (K = 4000) solutions 708 idp 60 not 352 open 296 | posets: none 1 one 60 several 0 undecided 296 | at most one 357
+x 3 3 2 3 3 (K = 20000) solutions 1139 idp 45 not 784 open 310 | posets: none 2 one 45 several 0 undecided 310 | at most one 357
+x 3 3 3 2 2 (K = 4000) solutions 570 idp 62 not 215 open 293 | posets: none 2 one 62 several 0 undecided 293 | at most one 357
+x 3 3 3 2 3 (K = 20000) solutions 889 idp 46 not 534 open 309 | posets: none 2 one 46 several 0 undecided 309 | at most one 357
+x 3 3 3 3 2 (K = 20000) solutions 685 idp 47 not 330 open 308 | posets: none 2 one 47 several 0 undecided 308 | at most one 357
+x 3 3 3 3 3 (K = 20000) solutions 734 idp 29 not 379 open 326 | posets: none 2 one 29 several 0 undecided 326 | at most one 357
+
+# 4. d = 5, x_i <= 3, only the posets A and B of Theorem 1.3. search -m 86 600 2000000000 x_1 ... x_5, and 58 in place of 86
+poset A, x 1 1 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 1 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 1 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 1 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 1 1 1 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 1 1 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 1 1 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 1 1 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 1 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 1 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 2 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 1 1 2 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 1 2 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 1 1 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 1 2 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 1 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 1 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 3 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 1 1 3 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 1 3 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 1 1 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 1 3 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 1 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 2 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 2 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 1 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 1 2 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 1 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 2 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 2 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 2 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 1 2 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 2 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 2 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 2 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 2 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 3 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 1 2 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 2 3 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 1 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 2 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 1 3 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 1 3 3 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 1 3 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 1 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 1 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 1 2 1 solutions 3 idp 1 not 2 open 0: one IDP simplex
+poset A, x 2 1 1 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 1 1 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 2 1 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 1 1 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 1 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 1 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 2 2 1 solutions 3 idp 1 not 2 open 0: one IDP simplex
+poset A, x 2 1 2 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 1 2 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 2 1 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 1 2 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 1 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 1 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 3 2 1 solutions 3 idp 1 not 2 open 0: one IDP simplex
+poset A, x 2 1 3 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 1 3 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 2 1 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 1 3 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 1 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 2 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 2 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 1 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 2 2 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 1 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 2 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 2 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 2 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 2 2 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 2 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 2 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 2 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 2 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 3 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 2 2 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 2 3 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 1 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 2 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 2 3 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 2 3 3 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 2 3 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 1 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 1 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 1 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 1 1 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 3 1 1 2 2 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 3 1 1 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 3 1 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 1 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 1 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 1 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 1 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 1 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 1 2 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 3 1 2 2 2 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 3 1 2 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 3 1 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 1 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 1 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 1 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 1 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 1 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 1 3 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 3 1 3 2 2 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 3 1 3 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset A, x 3 1 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 1 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 1 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 2 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 2 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 1 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 3 2 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 1 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 2 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 2 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 2 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 3 2 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 2 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 2 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 2 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 2 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 3 3 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset A, x 3 2 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 2 3 3 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 1 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 2 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset A, x 3 3 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset A, x 3 3 3 3 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset A, x 3 3 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 1 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 1 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 1 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 1 1 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 1 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 1 1 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 1 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 1 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 1 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 1 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 2 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 1 1 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 2 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 1 1 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 1 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 1 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 1 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 1 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 3 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 1 1 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 1 3 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 1 1 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 1 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 1 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 2 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 1 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 2 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 2 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 2 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 2 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 2 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 3 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 2 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 2 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 2 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 3 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 3 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 1 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 3 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 3 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 2 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 3 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 1 3 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 3 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 1 3 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 1 3 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 1 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 1 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 1 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 2 1 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 1 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 2 1 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 1 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 1 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 1 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 1 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 2 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 2 1 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 2 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 2 1 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 1 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 1 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 1 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 1 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 3 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 2 1 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 1 3 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 2 1 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 1 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 1 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 2 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 1 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 2 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 2 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 2 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 2 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 2 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 3 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 2 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 2 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 2 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 3 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 3 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 1 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 3 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 3 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 2 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 3 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 2 3 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 3 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 2 3 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 2 3 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 1 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 1 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 1 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 3 1 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 1 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 3 1 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 1 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 1 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 1 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 1 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 2 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 3 1 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 2 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 3 1 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 1 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 1 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 1 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 1 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 3 2 1 solutions 2 idp 1 not 1 open 0: one IDP simplex
+poset B, x 3 1 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 1 3 2 3 solutions 3 idp 0 not 3 open 0: no IDP simplex
+poset B, x 3 1 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 1 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 1 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 2 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 1 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 1 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 2 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 2 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 2 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 2 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 2 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 2 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 3 1 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 3 2 2 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 2 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 2 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 2 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 3 1 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 1 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 1 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 3 1 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 1 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 1 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 1 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 1 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 1 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 3 2 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 2 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 2 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 3 2 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 2 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 2 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 2 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 2 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 2 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 3 3 1 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 3 1 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 3 1 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+poset B, x 3 3 3 2 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 3 2 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 3 2 3 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 3 3 1 solutions 1 idp 1 not 0 open 0: one IDP simplex
+poset B, x 3 3 3 3 2 solutions 2 idp 0 not 2 open 0: no IDP simplex
+poset B, x 3 3 3 3 3 solutions 1 idp 0 not 1 open 0: no IDP simplex
+
+# 5. x = (1,1,1,1,1). search 600 4000000 1 1 1 1 1, complete output
+x 1 1 1 1 1 solutions 654 idp 524 not 130 open 0 | posets 357: none 0 one 276 several 81 undecided 0 | at most one 276
+  { 1<4 2<4 } idp 2 open 0: (210,2954,18990,44310,66465) (70,994,6390,14910,22365)
+  { 1<2 1<4 2<4 } idp 2 open 0: (14,210,1350,3150,4725) (14,70,510,1190,1785)
+  { 1<3 1<4 2<4 } idp 3 open 0: (6,98,630,1470,2205) (10,154,990,2310,3465) (30,434,2790,6510,9765)
+  { 1<2 1<3 1<4 2<4 } idp 2 open 0: (2,42,270,630,945) (2,14,102,238,357)
+  { 1<5 2<4 } idp 2 open 0: (315,4424,28440,66360,99540) (63,896,5760,13440,20160)
+  { 1<4 1<5 2<4 } idp 2 open 0: (105,1484,9540,22260,33390) (35,504,3240,7560,11340)
+  { 1<3 1<4 1<5 2<4 } idp 3 open 0: (5,84,540,1260,1890) (15,224,1440,3360,5040) (17,84,612,1428,2142)
+  { 1<4 2<3 2<4 } idp 2 open 0: (42,86,774,1806,2709) (14,30,270,630,945)
+  { 1<4 2<5 } idp 2 open 0: (308,6489,40788,95172,142758) (364,1533,11388,26572,39858)
+  { 1<5 2<5 } idp 4 open 0: (462,9723,61116,142604,213906) (231,4872,30624,71456,107184) (42,903,5676,13244,19866) (483,5082,33396,77924,116886)
+  { 1<2 1<5 2<5 } idp 3 open 0: (21,462,2904,6776,10164) (21,231,1518,3542,5313) (21,42,384,896,1344)
+  { 1<3 1<5 2<5 } idp 5 open 0: (6,147,924,2156,3234) (66,1407,8844,20636,30954) (33,714,4488,10472,15708) (69,735,4830,11270,16905)
+  { 1<2 1<3 1<5 2<5 } idp 2 open 0: (3,84,528,1232,1848) (3,42,276,644,966)
+  { 1<4 1<5 2<5 } idp 5 open 0: (154,3255,20460,47740,71610) (77,1638,10296,24024,36036) (14,315,1980,4620,6930) (161,1701,11178,26082,39123)
+  { 1<2 1<4 1<5 2<5 } idp 2 open 0: (7,168,1056,2464,3696) (7,84,552,1288,1932)
+  { 1<3 1<4 1<5 2<5 } idp 5 open 0: (2,63,396,924,1386) (11,252,1584,3696,5544) (22,483,3036,7084,10626) (23,252,1656,3864,5796)
+  { 1<2 1<3 1<4 1<5 2<5 } idp 2 open 0: (1,42,264,616,924) (1,21,138,322,483)
+  { 1<5 2<3 2<5 } idp 3 open 0: (84,255,2040,4760,7140) (42,129,1032,2408,3612) (105,159,1590,3710,5565)
+  { 1<3 1<5 2<3 2<5 } idp 3 open 0: (6,21,168,392,588) (12,39,312,728,1092) (15,24,240,560,840)
+  { 1<2 1<3 1<5 2<3 2<5 } idp 2 open 0: (3,12,96,224,336) (3,6,60,140,210)
+  { 1<4 1<5 2<3 2<5 } idp 2 open 0: (28,87,696,1624,2436) (35,54,540,1260,1890)
+  { 1<3 1<4 1<5 2<3 2<5 } idp 3 open 0: (2,9,72,168,252) (4,15,120,280,420) (5,9,90,210,315)
+  { 1<3 1<4 2<4 2<5 } idp 2 open 0: (16,119,816,1904,2856) (20,49,420,980,1470)
+  { 1<5 2<4 2<5 } idp 3 open 0: (168,1183,8112,18928,28392) (84,595,4080,9520,14280) (189,665,5130,11970,17955)
+  { 1<3 1<5 2<4 2<5 } idp 3 open 0: (12,91,624,1456,2184) (24,175,1200,2800,4200) (27,98,756,1764,2646)
+  { 1<4 1<5 2<4 2<5 } idp 6 open 0: (56,399,2736,6384,9576) (28,203,1392,3248,4872) (14,105,720,1680,2520) (63,224,1728,4032,6048)
+  { 1<2 1<4 1<5 2<4 2<5 } idp 3 open 0: (7,56,384,896,1344) (7,28,216,504,756) (7,14,132,308,462)
+  { 1<3 1<4 1<5 2<4 2<5 } idp 5 open 0: (2,21,144,336,504) (4,35,240,560,840) (8,63,432,1008,1512) (9,35,270,630,945)
+  { 1<5 2<3 2<4 2<5 } idp 2 open 0: (42,43,516,1204,1806) (21,22,264,616,924)
+  { 1<5 2<5 3<4 } idp 4 open 0: (90,819,1820,5460,8190) (45,414,920,2760,4140) (18,171,380,1140,1710) (99,450,1100,3300,4950)
+  { 1<2 1<5 2<5 3<4 } idp 3 open 0: (9,90,200,600,900) (9,45,110,330,495) (9,18,56,168,252)
+  { 1<4 1<5 2<5 3<4 } idp 4 open 0: (30,279,620,1860,2790) (6,63,140,420,630) (15,144,320,960,1440) (33,153,374,1122,1683)
+  { 1<3 1<4 1<5 2<5 3<4 } idp 5 open 0: (2,27,60,180,270) (5,54,120,360,540) (10,99,220,660,990) (11,54,132,396,594)
+  { 1<5 2<4 2<5 3<4 } idp 2 open 0: (36,111,296,888,1332) (45,69,230,690,1035)
+  { 1<4 1<5 2<4 2<5 3<4 } idp 3 open 0: (12,39,104,312,468) (6,21,56,168,252) (15,24,80,240,360)
+  { 1<2 1<4 1<5 2<4 2<5 3<4 } idp 2 open 0: (3,12,32,96,144) (3,6,20,60,90)
+  { 1<3 1<4 1<5 2<4 2<5 3<4 } idp 3 open 0: (2,9,24,72,108) (4,15,40,120,180) (5,9,30,90,135)
+  { 1<5 3<5 } idp 2 open 0: (300,7224,22575,60200,90300) (150,3624,11325,30200,45300)
+  { 1<2 1<5 3<5 } idp 2 open 0: (6,168,525,1400,2100) (12,312,975,2600,3900)
+  { 1<4 1<5 3<5 } idp 2 open 0: (100,2424,7575,20200,30300) (50,1224,3825,10200,15300)
+  { 1<2 1<4 1<5 3<5 } idp 2 open 0: (2,72,225,600,900) (4,120,375,1000,1500)
+  { 1<4 2<4 3<5 } idp 2 open 0: (72,584,1971,5256,7884) (24,200,675,1800,2700)
+  { 1<2 1<4 2<4 3<5 } idp 2 open 0: (8,72,243,648,972) (8,24,99,264,396)
+  { 1<5 2<4 3<5 } idp 2 open 0: (108,872,2943,7848,11772) (54,440,1485,3960,5940)
+  { 1<4 1<5 2<4 3<5 } idp 5 open 0: (36,296,999,2664,3996) (6,56,189,504,756) (18,152,513,1368,2052) (12,104,351,936,1404)
+  { 1<2 1<4 1<5 2<4 3<5 } idp 2 open 0: (2,24,81,216,324) (4,40,135,360,540)
+  { 1<3 1<4 1<5 2<4 3<5 } idp 3 open 0: (3,32,108,288,432) (9,80,270,720,1080) (11,32,132,352,528)
+  { 2<5 3<5 } idp 3 open 0: (312,3756,12207,32552,48828) (168,1014,3549,9464,14196) (240,3615,5784,19280,28920)
+  { 1<4 2<5 3<5 } idp 3 open 0: (104,1260,4095,10920,16380) (56,342,1197,3192,4788) (80,1215,1944,6480,9720)
+  { 1<5 2<5 3<5 } idp 5 open 0: (156,1884,6123,16328,24492) (78,948,3081,8216,12324) (84,510,1785,4760,7140) (42,258,903,2408,3612)
+  { 1<2 1<5 2<5 3<5 } idp 4 open 0: (6,84,273,728,1092) (12,156,507,1352,2028) (6,42,147,392,588) (15,240,384,1280,1920)
+  { 1<3 1<5 2<5 3<5 } idp 5 open 0: (39,480,1560,4160,6240) (21,132,462,1232,1848) (6,105,168,560,840) (24,375,600,2000,3000)
+  { 1<2 1<3 1<5 2<5 3<5 } idp 3 open 0: (3,48,156,416,624) (3,24,84,224,336) (3,60,96,320,480)
+  { 1<4 1<5 2<5 3<5 } idp 7 open 0: (52,636,2067,5512,8268) (26,324,1053,2808,4212) (28,174,609,1624,2436) (14,90,315,840,1260)
+  { 1<2 1<4 1<5 2<5 3<5 } idp 4 open 0: (2,36,117,312,468) (4,60,195,520,780) (2,18,63,168,252) (5,90,144,480,720)
+  { 1<3 1<4 1<5 2<5 3<5 } idp 3 open 0: (13,168,546,1456,2184) (7,48,168,448,672) (8,135,216,720,1080)
+  { 1<2 1<3 1<4 1<5 2<5 3<5 } idp 3 open 0: (1,24,78,208,312) (1,12,42,112,168) (1,30,48,160,240)
+  { 2<3 2<5 3<5 } idp 2 open 0: (96,291,1164,3104,4656) (60,183,366,1220,1830)
+  { 1<4 2<3 2<5 3<5 } idp 2 open 0: (32,99,396,1056,1584) (20,63,126,420,630)
+  { 1<5 2<3 2<5 3<5 } idp 3 open 0: (48,147,588,1568,2352) (24,75,300,800,1200) (30,93,186,620,930)
+  { 1<3 1<5 2<3 2<5 3<5 } idp 4 open 0: (6,21,84,224,336) (12,39,156,416,624) (15,24,120,320,480) (6,21,42,140,210)
+  { 1<2 1<3 1<5 2<3 2<5 3<5 } idp 3 open 0: (3,12,48,128,192) (3,6,30,80,120) (3,12,24,80,120)
+  { 1<4 1<5 2<3 2<5 3<5 } idp 3 open 0: (16,51,204,544,816) (8,27,108,288,432) (10,33,66,220,330)
+  { 1<3 1<4 1<5 2<3 2<5 3<5 } idp 4 open 0: (2,9,36,96,144) (4,15,60,160,240) (5,9,45,120,180) (2,9,18,60,90)
+  { 1<2 1<3 1<4 1<5 2<3 2<5 3<5 } idp 2 open 0: (1,6,24,64,96) (1,6,12,40,60)
+  { 2<4 2<5 3<5 } idp 3 open 0: (120,484,1815,4840,7260) (72,146,657,1752,2628) (90,455,819,2730,4095)
+  { 1<4 2<4 2<5 3<5 } idp 4 open 0: (40,164,615,1640,2460) (24,50,225,600,900) (56,76,399,1064,1596) (30,155,279,930,1395)
+  { 1<5 2<4 2<5 3<5 } idp 5 open 0: (60,244,915,2440,3660) (30,124,465,1240,1860) (36,74,333,888,1332) (18,38,171,456,684)
+  { 1<3 1<5 2<4 2<5 3<5 } idp 3 open 0: (15,64,240,640,960) (9,20,90,240,360) (9,50,90,300,450)
+  { 1<4 1<5 2<4 2<5 3<5 } idp 6 open 0: (20,84,315,840,1260) (10,44,165,440,660) (12,26,117,312,468) (6,14,63,168,252)
+  { 1<2 1<4 1<5 2<4 2<5 3<5 } idp 4 open 0: (2,12,45,120,180) (4,20,75,200,300) (2,6,27,72,108) (5,30,54,180,270)
+  { 1<3 1<4 1<5 2<4 2<5 3<5 } idp 3 open 0: (5,24,90,240,360) (3,8,36,96,144) (3,20,36,120,180)
+  { 1<2 1<3 1<4 1<5 2<4 2<5 3<5 } idp 3 open 0: (1,8,30,80,120) (1,4,18,48,72) (1,10,18,60,90)
+  { 1<5 2<3 2<4 2<5 3<5 } idp 2 open 0: (24,25,150,400,600) (12,13,78,208,312)
+  { 1<4 1<5 2<3 2<4 2<5 3<5 } idp 2 open 0: (4,5,30,80,120) (8,9,54,144,216)
+  { 1<4 1<5 2<4 2<5 4<5 } idp 2 open 0: (30,155,744,930,1860) (15,80,384,480,960)
+  { 1<2 1<4 1<5 2<4 2<5 4<5 } idp 2 open 0: (5,30,144,180,360) (5,15,84,105,210)
+  { 1<3 1<4 1<5 2<4 2<5 4<5 } idp 3 open 0: (3,20,96,120,240) (6,35,168,210,420) (7,20,112,140,280)
+  { 1<4 1<5 2<4 2<5 3<5 4<5 } idp 3 open 0: (12,39,104,156,312) (6,21,56,84,168) (15,24,80,120,240)
+  { 1<2 1<4 1<5 2<4 2<5 3<5 4<5 } idp 2 open 0: (3,12,32,48,96) (3,6,20,30,60)
+  { 1<3 1<4 1<5 2<4 2<5 3<5 4<5 } idp 3 open 0: (2,9,24,36,72) (4,15,40,60,120) (5,9,30,45,90)

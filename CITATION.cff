@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A conjectured classification of IDP reflexive weighted projective space simplices is false"
+type: software
+authors:
+  - family-names: Ireland
+    given-names: Dylan
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+abstract: >-
+  Braun, Davis, Hanely, Lane and Solus conjectured that a multiplicity vector and a divisibility poset that is
+  not an antichain belong to exactly one reflexive weighted projective space simplex with the integer
+  decomposition property. This repository has a paper about both halves of the conjecture. For five or more
+  distinct weights some data belong to no simplex. That several simplices can have the same data was known
+  before: an example was posted in September 2026 in the GitHub project trureturing, and others were proved on
+  1 December 2026 in the GitHub collection foraevum/solved-conjectures. The paper adds data with exactly two
+  simplices for four or more distinct weights. Two programs check the examples and a third one does the
+  computation behind the open question. Not peer reviewed. The programs are under the MIT License. The paper, the text and the data are
+  under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+keywords:
+  - integer decomposition property
+  - reflexive simplex
+  - weighted projective space
+  - lattice polytope
+  - counterexample
