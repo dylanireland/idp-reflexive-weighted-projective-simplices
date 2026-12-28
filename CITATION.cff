@@ -7,6 +7,7 @@ authors:
     given-names: Dylan
 version: 1.0.0
 date-released: 2026-12-24
+url: "https://hexagonmath.org/2612.10482"
 license: MIT
 abstract: >-
   Braun, Davis, Hanely, Lane and Solus conjectured that a multiplicity vector and a divisibility poset that is
