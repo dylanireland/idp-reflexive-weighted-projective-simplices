@@ -9,6 +9,8 @@ paper in this repository, [paper.tex](paper.tex), is about the two ways in which
 such list, which is new here. Sometimes there are two or more. That was known before: an example was posted in
 September 2026 without a proof [5], and three others were published with a proof on 1 December 2026 [6].
 
+The paper is on Hexagon: [hexagon:2612.10482](https://hexagonmath.org/2612.10482).
+
 ## The question
 
 Take a list of positive whole numbers, for example (3, 6, 20, 30). It has four entries, so it describes a
