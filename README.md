@@ -76,7 +76,7 @@ no such sum. The last line has to be CONFIRMED.
 
 This takes a few seconds. It shares no code with the first program and checks the tables and the steps of the
 proofs in the paper. The proofs are short and do not need a computer. Both programs read
-[examples.json](examples.json) and run on GitHub after every change.
+[examples.json](examples.json).
 
     cc -O2 -o search search.c
     ./search 600 100000 1 1 1 2
